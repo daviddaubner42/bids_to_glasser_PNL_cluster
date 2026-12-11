@@ -1,7 +1,7 @@
 # Specify the directories on your system
 
 # The directory with the Snakemake pipeline specification (this repository)
-rootdir: /data/pnl/U01_HCP_Psychosis/bids_to_glasser_fc_xcpd
+rootdir: /data/pnl/U01_HCP_Psychosis/bids_to_glasser_PNL_cluster
 
 # Existing fMRIPrep derivatives used as input (read-only)
 fmriprep_dir: /data/pnl/U01_HCP_Psychosis/data_processing/BIDS/derivatives/fmriprep
