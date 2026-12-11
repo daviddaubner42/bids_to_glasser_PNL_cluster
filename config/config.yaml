@@ -1,11 +1,14 @@
-# Specify the directories on your systems
+# Specify the directories on your system
 
-# The BIDS directory with data to be processed
-datadir: 
 # The directory with the Snakemake pipeline specification (this repository)
-rootdir: 
+rootdir: /data/pnl/U01_HCP_Psychosis/bids_to_glasser_fc_xcpd
 
-# The singularity containers used by the pipeline
+# Existing fMRIPrep derivatives used as input (read-only)
+fmriprep_dir: /data/pnl/U01_HCP_Psychosis/data_processing/BIDS/derivatives/fmriprep
+
+# Directory where XCP-D derivatives are written
+xcpd_dir: /data/pnl/U01_HCP_Psychosis/data_processing/BIDS/derivatives/xcp_d
+
+# The singularity container used by the pipeline
 containers:
-  fmriprep: docker://nipreps/fmriprep:latest
-  xcp_d: docker://pennlinc/xcp_d:latest
+  xcp_d: docker://pennlinc/xcp_d:26.3.0
